@@ -8,12 +8,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 ///   print('value has changed');
 /// });
 /// ```
-void useValueChangedCallback<T>(
-  T value,
-  Function() valueChange,
-) {
+void useValueChangedCallback<T>(T value, Function() valueChange) {
   final context = useContext();
-  useValueChanged(value, (_, __) {
+  useValueChanged(value, (_, _) {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (context.mounted) {
         valueChange();

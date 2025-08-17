@@ -9,8 +9,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 /// ```dart
 /// useInterval(() => print('elapsed'), const Duration(seconds: 1), enabled: true);
 /// ```
-void useInterval(VoidCallback callback, Duration duration,
-    {bool enabled = true}) {
+void useInterval(
+  VoidCallback callback,
+  Duration duration, {
+  bool enabled = true,
+}) {
   useEffect(() {
     if (enabled) {
       final timer = Timer.periodic(duration, (_) {

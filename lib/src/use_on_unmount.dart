@@ -8,5 +8,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 /// });
 /// ```
 void useOnUnmount(VoidCallback cb) {
-  useEffect(() => () => cb(), []);
+  useEffect(
+    () =>
+        () => cb(),
+    [],
+  );
 }

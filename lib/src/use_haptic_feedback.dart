@@ -26,8 +26,10 @@ VoidCallback useHapticFeedback([HapticsType type = HapticsType.heavy]) {
 /// ```dart
 /// useValueChangedHapticFeedback(true, HapticsType.success);
 /// ```
-void useValueChangedHapticFeedback(Object? value,
-    [HapticsType type = HapticsType.heavy]) {
+void useValueChangedHapticFeedback(
+  Object? value, [
+  HapticsType type = HapticsType.heavy,
+]) {
   final feedback = useHapticFeedback(type);
   useValueChanged(value, (_, __) {
     feedback();
