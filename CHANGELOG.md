@@ -1,3 +1,10 @@
+## [0.2.0] - Update dependencies and cleanup logic
+
+- Update interval logic for `useTimeout`
+- Require to dart 3.9+
+- Update dependencies
+- Update lint and format cpde
+
 ## [0.1.3] - New hooks
 
 - Add **enabled** param to `useInterval` hook
