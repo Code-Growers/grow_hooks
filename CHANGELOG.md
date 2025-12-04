@@ -1,3 +1,9 @@
+## [0.3.0] - Update dependencies and add tests
+
+- Add tests
+- Require to dart 3.10+
+- Bump `haptic_feedback` library
+
 ## [0.2.0] - Update dependencies and cleanup logic
 
 - Update interval logic for `useTimeout`

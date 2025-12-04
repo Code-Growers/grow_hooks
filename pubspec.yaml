@@ -1,24 +1,24 @@
 name: grow_hooks
 description: Reusable set of Flutter hooks used across our multiple projects.
-version: 0.2.0
+version: 0.3.0
 repository: https://github.com/Code-Growers/grow_hooks
 issue_tracker: https://github.com/Code-Growers/grow_hooks/issues
 homepage: https://codegrowers.tech
 
 environment:
-  sdk: ">=3.9.0 <4.0.0"
+  sdk: ">=3.10.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  flutter_hooks: ^0.21.3
-  haptic_feedback: ^0.5.1+1
+  flutter_hooks: ^0.21.3+1
+  haptic_feedback: ^0.6.4
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: 6.0.0
-  index_generator: 4.1.0
+  index_generator: 4.1.2
 
 flutter:
   generate: true

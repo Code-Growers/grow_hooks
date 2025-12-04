@@ -40,4 +40,8 @@ MIT
 
 ## Test
 
-TODO
+Run tests with:
+
+```bash
+flutter test
+```
