@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grow_hooks/grow_hooks.dart';
 import 'package:haptic_feedback/haptic_feedback.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   // Note: Haptic feedback cannot be fully tested as it requires device capabilities.

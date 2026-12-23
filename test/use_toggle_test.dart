@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:grow_hooks/grow_hooks.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('useToggle', () {
@@ -166,6 +166,12 @@ void main() {
 
       expect(toggle1, true);
       expect(toggle2, true);
+
+      setToggle2();
+      await tester.pump();
+
+      expect(toggle1, true);
+      expect(toggle2, false);
     });
 
     testWidgets('can be used in a typical UI pattern', (tester) async {

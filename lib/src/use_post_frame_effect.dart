@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
 /// Simple wrapper around `useEffect` hook. The only difference that inner callback is wrapped inside `addPostFrameCallback`.

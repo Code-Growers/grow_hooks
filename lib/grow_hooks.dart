@@ -1,7 +1,5 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
-library grow_hooks;
-
 export 'src/use_disposable_ref.dart';
 export 'src/use_form_field.dart';
 export 'src/use_haptic_feedback.dart';

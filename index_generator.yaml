@@ -1,5 +1,6 @@
 index_generator:
   exclude:
     - "**.g.dart"
-  indexes:
-    - path: lib
+  libraries:
+    - directory_path: lib
+      include_library: false

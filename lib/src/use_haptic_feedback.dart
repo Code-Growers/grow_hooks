@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:haptic_feedback/haptic_feedback.dart';
 
@@ -31,7 +31,7 @@ void useValueChangedHapticFeedback(
   HapticsType type = HapticsType.heavy,
 ]) {
   final feedback = useHapticFeedback(type);
-  useValueChanged(value, (_, __) {
+  useValueChanged(value, (_, _) {
     feedback();
     return false;
   });

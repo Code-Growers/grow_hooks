@@ -1,3 +1,9 @@
+## [0.3.1] - Update dependencies
+
+- Allow `haptic_feedback` 1.x, versions from 0.6.4 still work. From 0.7.0 on it needs Flutter 3.47+ and Android API 24+
+- Replace deprecated `material.dart` imports
+- Add example
+
 ## [0.3.0] - Update dependencies and add tests
 
 - Add tests
